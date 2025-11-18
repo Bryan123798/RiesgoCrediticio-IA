@@ -1,0 +1,110 @@
+/* Form.css (o como se llame tu archivo CSS para el login) */
+
+body {
+  background-color: #f2f4f7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.login-container {
+  max-width: 420px;
+  margin: 80px auto; 
+  padding: 30px 25px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h2 {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.login-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #555;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 18px; /* Espacio debajo de cada input */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s ease;
+}
+
+.login-container input:focus {
+  border-color: #4CAF50; /* Un verde para el foco, como lo tenías */
+  outline: none;
+  background-color: #fff;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.login-container button[type="submit"]:hover {
+  background-color: #43a047;
+}
+
+.login-container button:not([type="submit"]) {
+  background-color: #2196F3; /* Un azul para el botón secundario */
+  color: white;
+}
+
+.login-container button:not([type="submit"]):hover {
+  background-color: #1e88e5;
+}
+
+/* --- ESTILOS MEJORADOS PARA EL MENSAJE GENERAL (el <p>{message}</p>) --- */
+/* Este estilo se aplicará a cualquier <p> directamente dentro de .login-container */
+/* Si quieres ser más específico, añade una clase a tu <p> en LoginForm.jsx, ej: <p className="general-message">{message}</p> */
+.login-container p {
+  margin-top: 15px;    /* Más espacio arriba */
+  margin-bottom: 15px; /* Espacio abajo */
+  padding: 10px 15px;  /* Relleno interno */
+  font-size: 0.95rem;  /* Tamaño de fuente ligeramente mayor */
+  text-align: center;
+  color: #721c24;      /* Color de texto rojo oscuro (buen contraste) */
+  background-color: #f8d7da; /* Fondo rosa/rojo muy claro */
+  border: 1px solid #f5c6cb;   /* Borde rojo claro */
+  border-radius: 5px;         /* Esquinas redondeadas */
+  font-weight: 500;           /* Texto ligeramente más grueso */
+  line-height: 1.4;           /* Para mejor legibilidad si hay múltiples líneas */
+}
+
+/* --- NUEVOS ESTILOS PARA LOS MENSAJES DE ERROR DE CAMPO ESPECÍFICO --- */
+/* Esto aplicará a <span className="error-message">Tu error aquí</span> */
+.error-message {
+  display: block; /* Para que ocupe su propia línea debajo del input */
+  color: #d32f2f;  /* Color rojo para el texto del error */
+  font-size: 0.8rem; /* Un poco más pequeño para no ser tan invasivo */
+  font-weight: 500; /* Para que sea legible */
+  /* Ajusta el margen superior para que quede bien debajo del input.
+     Como el input tiene margin-bottom: 18px, un margin-top negativo
+     acerca el mensaje al input. */
+  margin-top: -12px; 
+  margin-bottom: 10px; /* Espacio antes del siguiente label/input */
+  padding-left: 2px;  /* Una pequeña sangría si se desea */
+  text-align: left; /* Común para errores de campo */
+}
